@@ -1,3 +1,214 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Futuristic abstract background with soft gradients and glow effects.",
+      "imageUrl": "https://picsum.photos/seed/hero/1920/1080",
+      "imageHint": "futuristic abstract background"
+    },
+    {
+      "id": "featured-product-1",
+      "description": "Mockup of a classic T-shirt.",
+      "imageUrl": "https://picsum.photos/seed/featured1/600/400",
+      "imageHint": "t-shirt mockup"
+    },
+    {
+      "id": "featured-product-2",
+      "description": "Mockup of a professional sports jersey.",
+      "imageUrl": "https://picsum.photos/seed/featured2/600/400",
+      "imageHint": "jersey mockup"
+    },
+    {
+      "id": "featured-product-3",
+      "description": "Mockup of an urban-style hoodie.",
+      "imageUrl": "https://picsum.photos/seed/featured3/600/400",
+      "imageHint": "hoodie mockup"
+    },
+    {
+      "id": "trending-design-1",
+      "description": "Dragon fire themed T-shirt design.",
+      "imageUrl": "https://picsum.photos/seed/trending1/400/400",
+      "imageHint": "dragon t-shirt design"
+    },
+    {
+      "id": "trending-design-2",
+      "description": "Geometric pattern T-shirt design.",
+      "imageUrl": "https://picsum.photos/seed/trending2/400/400",
+      "imageHint": "geometric t-shirt design"
+    },
+    {
+      "id": "trending-design-3",
+      "description": "Abstract cyberpunk hoodie design.",
+      "imageUrl": "https://picsum.photos/seed/trending3/400/400",
+      "imageHint": "cyberpunk hoodie design"
+    },
+    {
+      "id": "trending-design-4",
+      "description": "Retro sports jersey design.",
+      "imageUrl": "https://picsum.photos/seed/trending4/400/400",
+      "imageHint": "retro sports jersey design"
+    },
+    {
+      "id": "trending-design-5",
+      "description": "Vintage sportswear design.",
+      "imageUrl": "https://picsum.photos/seed/trending5/400/400",
+      "imageHint": "vintage sportswear design"
+    },
+    {
+      "id": "trending-design-6",
+      "description": "Minimalist line art T-shirt design.",
+      "imageUrl": "https://picsum.photos/seed/trending6/400/400",
+      "imageHint": "minimalist t-shirt design"
+    },
+    {
+      "id": "feature-icon-3d",
+      "description": "Icon representing 3D design.",
+      "imageUrl": "https://picsum.photos/seed/feature1/50/50",
+      "imageHint": "3d design icon"
+    },
+    {
+      "id": "feature-icon-2d",
+      "description": "Icon representing 2D editing.",
+      "imageUrl": "https://picsum.photos/seed/feature2/50/50",
+      "imageHint": "2d editor icon"
+    },
+    {
+      "id": "feature-icon-team",
+      "description": "Icon representing team orders.",
+      "imageUrl": "https://picsum.photos/seed/feature3/50/50",
+      "imageHint": "team order icon"
+    },
+    {
+      "id": "feature-icon-ai",
+      "description": "Icon representing AI assistance.",
+      "imageUrl": "https://picsum.photos/seed/feature4/50/50",
+      "imageHint": "ai assistant icon"
+    },
+    {
+      "id": "feature-icon-template",
+      "description": "Icon representing template library.",
+      "imageUrl": "https://picsum.photos/seed/feature5/50/50",
+      "imageHint": "template library icon"
+    },
+    {
+      "id": "feature-icon-delivery",
+      "description": "Icon representing fast delivery.",
+      "imageUrl": "https://picsum.photos/seed/feature6/50/50",
+      "imageHint": "fast delivery icon"
+    },
+    {
+      "id": "feature-icon-materials",
+      "description": "Icon representing quality materials.",
+      "imageUrl": "https://picsum.photos/seed/feature7/50/50",
+      "imageHint": "quality materials icon"
+    },
+    {
+      "id": "feature-icon-preview",
+      "description": "Icon representing live preview.",
+      "imageUrl": "https://picsum.photos/seed/feature8/50/50",
+      "imageHint": "live preview icon"
+    },
+    {
+      "id": "design-of-day-mockup",
+      "description": "Full-width mockup of the design of the day.",
+      "imageUrl": "https://picsum.photos/seed/design-day/800/600",
+      "imageHint": "featured design mockup"
+    },
+    {
+      "id": "best-seller-1",
+      "description": "Mockup of a best-selling product.",
+      "imageUrl": "https://picsum.photos/seed/best1/300/300",
+      "imageHint": "best selling t-shirt"
+    },
+    {
+      "id": "best-seller-2",
+      "description": "Mockup of another best-selling product.",
+      "imageUrl": "https://picsum.photos/seed/best2/300/300",
+      "imageHint": "best selling jersey"
+    },
+    {
+      "id": "best-seller-3",
+      "description": "Mockup of a third best-selling product.",
+      "imageUrl": "https://picsum.photos/seed/best3/300/300",
+      "imageHint": "best selling hoodie"
+    },
+    {
+      "id": "community-design-1",
+      "description": "User-generated design showcased in the community.",
+      "imageUrl": "https://picsum.photos/seed/community1/400/400",
+      "imageHint": "community design example 1"
+    },
+    {
+      "id": "community-design-2",
+      "description": "Another user-generated design.",
+      "imageUrl": "https://picsum.photos/seed/community2/400/400",
+      "imageHint": "community design example 2"
+    },
+    {
+      "id": "community-design-3",
+      "description": "A third community design example.",
+      "imageUrl": "https://picsum.photos/seed/community3/400/400",
+      "imageHint": "community design example 3"
+    },
+    {
+      "id": "category-tshirt",
+      "description": "Image representing the T-shirt category.",
+      "imageUrl": "https://picsum.photos/seed/cat1/300/300",
+      "imageHint": "t-shirt category"
+    },
+    {
+      "id": "category-jersey",
+      "description": "Image representing the Jersey category.",
+      "imageUrl": "https://picsum.photos/seed/cat2/300/300",
+      "imageHint": "jersey category"
+    },
+    {
+      "id": "category-hoodie",
+      "description": "Image representing the Hoodie category.",
+      "imageUrl": "https://picsum.photos/seed/cat3/300/300",
+      "imageHint": "hoodie category"
+    },
+    {
+      "id": "category-cap",
+      "description": "Image representing the Cap category.",
+      "imageUrl": "https://picsum.photos/seed/cat4/300/300",
+      "imageHint": "cap category"
+    },
+    {
+      "id": "category-shorts",
+      "description": "Image representing the Shorts category.",
+      "imageUrl": "https://picsum.photos/seed/cat5/300/300",
+      "imageHint": "shorts category"
+    },
+    {
+      "id": "category-sportswear",
+      "description": "Image representing the Sportswear category.",
+      "imageUrl": "https://picsum.photos/seed/cat6/300/300",
+      "imageHint": "sportswear category"
+    },
+    {
+      "id": "ready-to-buy-1",
+      "description": "Product image for a ready-to-buy item.",
+      "imageUrl": "https://picsum.photos/seed/rtb1/300/300",
+      "imageHint": "ready to ship product 1"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Photo of a customer providing a testimonial.",
+      "imageUrl": "https://picsum.photos/seed/test1/50/50",
+      "imageHint": "customer photo 1"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Photo of another customer providing a testimonial.",
+      "imageUrl": "https://picsum.photos/seed/test2/50/50",
+      "imageHint": "customer photo 2"
+    },
+    {
+      "id": "mobile-app-mockup",
+      "description": "Phone mockup displaying the mobile app interface.",
+      "imageUrl": "https://picsum.photos/seed/mobilemock/300/600",
+      "imageHint": "phone mockup displaying app"
+    }
+  ]
 }

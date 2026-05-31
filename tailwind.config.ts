@@ -10,8 +10,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['Inter', 'sans-serif'],
-        headline: ['Inter', 'sans-serif'],
+        body: ['var(--font-body)', 'Inter', 'sans-serif'],
+        headline: ['var(--font-headline)', 'Space Grotesk', 'sans-serif'],
         code: ['monospace'],
       },
       colors: {
@@ -88,10 +88,44 @@ export default {
             height: '0',
           },
         },
+        float: {
+          '0%, 100%': { transform: 'translateY(-5px)' },
+          '50%': { transform: 'translateY(5px)' },
+        },
+        glow: {
+          '0%, 100%': { opacity: '0.6' },
+          '50%': { opacity: '1' },
+        },
+        pulseGlowPrimary: {
+          '0%': {
+            boxShadow: '0 0 5px hsla(var(--glow-primary)), 0 0 10px hsla(var(--glow-primary)), 0 0 15px hsla(var(--glow-primary))',
+          },
+          '50%': {
+            boxShadow: '0 0 10px hsla(var(--glow-primary)), 0 0 20px hsla(var(--glow-primary)), 0 0 30px hsla(var(--glow-primary))',
+          },
+          '100%': {
+            boxShadow: '0 0 5px hsla(var(--glow-primary)), 0 0 10px hsla(var(--glow-primary)), 0 0 15px hsla(var(--glow-primary))',
+          },
+        },
+        pulseGlowAccent: {
+          '0%': {
+            boxShadow: '0 0 5px hsla(var(--glow-accent)), 0 0 10px hsla(var(--glow-accent)), 0 0 15px hsla(var(--glow-accent))',
+          },
+          '50%': {
+            boxShadow: '0 0 10px hsla(var(--glow-accent)), 0 0 20px hsla(var(--glow-accent)), 0 0 30px hsla(var(--glow-accent))',
+          },
+          '100%': {
+            boxShadow: '0 0 5px hsla(var(--glow-accent)), 0 0 10px hsla(var(--glow-accent)), 0 0 15px hsla(var(--glow-accent))',
+          },
+        },
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
+        float: 'float 3s ease-in-out infinite',
+        glow: 'glow 1.5s ease-in-out infinite',
+        'pulse-glow-primary': 'pulseGlowPrimary 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+        'pulse-glow-accent': 'pulseGlowAccent 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
       },
     },
   },
